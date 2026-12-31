@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+repricer.json
+repricer.json.bak
+revise.csv
+linkedin-banner.png
